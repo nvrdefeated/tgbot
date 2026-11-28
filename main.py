@@ -14,7 +14,8 @@ from datetime import datetime, timezone, timedelta
 OWNER_ID = 1231812641799012425
 PREFIX = "-"
 TOKENS = [
- os.getenv("DISCORD_TOKEN_1"), os.getenv("DISCORD_TOKEN_2")]
+    os.getenv("DISCORD_TOKEN_1"),
+    os.getenv("DISCORD_TOKEN_2")
 ]
 
 active_clients = []
