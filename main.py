@@ -9,6 +9,11 @@ import re
 import aiohttp
 import requests
 from datetime import datetime, timezone, timedelta
+intents = discord.Intents.default()
+intents.message_content = True
+intents.members = True
+intents.guilds = True
+intents.guild_messages = True
 
 # --- BOT CONFIGURATION ---
 OWNER_ID = 1231812641799012425
