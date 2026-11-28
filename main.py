@@ -19,8 +19,8 @@ intents.guild_messages = True
 OWNER_ID = 1231812641799012425
 PREFIX = "-"
 TOKENS = [
-    os.getenv("DISCORD_TOKEN_1"),
-    os.getenv("DISCORD_TOKEN_2")
+    "MTQ5NzExNDM2NzIzMjMxMTM0OA.Gx6vsO.81DHmZwGXf78MRZiPelEl6gmv8QmGDR8sG-VQk",
+    "MTQ5NzExNDM2NzIzMjMxMTM0OA.GwpR2g.IBYGAnnpaidaCbcUS4fNIPouCPsMWaM7Eofm7k"
 ]
 
 active_clients = []
